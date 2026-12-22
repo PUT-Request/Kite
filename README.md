@@ -18,4 +18,4 @@ Ask your preferred coding assistant to help you set it up.
 
 ## License
 
-MIT
+Custom source-available license with strict Claude/Anthropic exclusion. See [LICENSE](LICENSE). Existing commercial-use restrictions, prior grants, and third-party terms remain unchanged.

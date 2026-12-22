@@ -35,3 +35,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ---
 
 For questions or licensing inquiries, contact: put@fmhy
+
+## Source-available terms: strict Claude / Anthropic exclusion (prospective grants)
+
+For new grants of rights in owner-controlled material, the existing permissions are subject to the following additional conditions. This is source-available, not open source.
+
+No licensee may directly or indirectly use Claude, Claude Code, or any model, product, API, service, crawler or automated system of Anthropic, PBC or its affiliates to access, read, index, inspect, analyze, review, test, modify, summarize, document, generate modifications to, or otherwise process covered material, even for independent purposes. No licensee may send, upload, submit, disclose, sublicense, transfer or otherwise expose covered material, excerpts, derivatives or representations revealing it to Anthropic or its affiliates, directly or through third-party clients, agents, providers, proxies, aggregators, cloud services, tools or intermediaries.
+
+Existing commercial and non-commercial restrictions remain unchanged. This section applies prospectively, does not revoke previously granted rights, alter third-party license terms, or override mandatory legal exceptions. It grants no additional permissions.
+
+Scope: This license applies solely to original source code and documentation that the named holder is entitled to license. Other contributors' rights, upstream code, dependencies, copied content, third-party assets, fonts, models, weights, datasets, exported third-party prompts, user data, logs, credentials, secrets, personal information and prior grants are excluded and remain subject to their applicable terms.
